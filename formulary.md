@@ -29,11 +29,11 @@ possible answers and it's numeric equivalents:
 
 4. que tanto tiempo dedicas a estudiar
 
- 1. menos de 1 hora    
- 2. 1 hora       
- 3. entre 1 y 2 horas    
- 4. entre 2 y 3 horas   
- 5. mas de 3 horas       
+ 1, menos de 1 hora    
+ 2, 1 hora       
+ 3, entre 1 y 2 horas    
+ 4, entre 2 y 3 horas   
+ 5, mas de 3 horas       
 
 5.que tan frecuentemente consumes contenido como historias, libros, novelas en tu tiempo libre = related to question 1
 
@@ -64,11 +64,11 @@ possible answers and it's numeric equivalents:
 
 8.que tanto tiempo dedicas a tus pasatiempos 
 
- 1. menos de 1 hora    
- 2. 1 hora       
- 3. entre 1 y 2 horas    
- 4. entre 2 y 3 horas   
- 5. mas de 3 horas       
+ 1, menos de 1 hora    
+ 2, 1 hora       
+ 3, entre 1 y 2 horas    
+ 4, entre 2 y 3 horas   
+ 5, mas de 3 horas       
 
 
 
