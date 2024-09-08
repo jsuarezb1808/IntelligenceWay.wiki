@@ -19,5 +19,20 @@
 ## 29/8/2024
 ![image](https://github.com/user-attachments/assets/5938fcc6-cd6a-4c9e-9313-03a43dbc9724)
 
-##
+## 1/9/2024
+![image](https://github.com/user-attachments/assets/87d23514-b877-4bbb-8e00-24c145202927)
+
+## 2/9/2024
+![image](https://github.com/user-attachments/assets/33ee114a-98c6-4649-8f59-d238cbdb1cae)
+
+## 4/9/2024
+![image](https://github.com/user-attachments/assets/481d1c28-7f89-490f-a99f-2bbc21dd22c1)
+
+## 5/9/2024
+![image](https://github.com/user-attachments/assets/d4f2fb79-f581-41cb-8c18-8362497a8e40)
+
+## 7/9/2024
+![image](https://github.com/user-attachments/assets/5f910936-a771-4029-b203-6a415b88cbd3)
+
+
 
