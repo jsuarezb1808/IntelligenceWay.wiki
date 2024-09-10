@@ -1,8 +1,8 @@
 # 1. Backlog and architecture updates -> Camilo Ortegon
 As of the changes made to backlog, the main changes are:
-- ####  3 new requirements added: #17, #18 and #19. They go around other existing requirement, they were necessary to the project because we planned to give some features that weren't documented.  
-- ####  1 deleted requeriment: #7. It was redundant to one of the other requirements, so it didn't give any extra value to our project.
-- ####  We changes the language of the requirements to english, as it's necessary to our delivery.
+- 3 new requirements added: #17, #18 and #19. They go around other existing requirement, they were necessary to the project because we planned to give some features that weren't documented.  
+- 1 deleted requeriment: #7. It was redundant to one of the other requirements, so it didn't give any extra value to our project.
+- We changes the language of the requirements to english, as it's necessary to our delivery.
 
 As of the changes to architecture, we as a team had a meeting where we refined our existing project diagrams.
 ![image](https://github.com/user-attachments/assets/f00af938-c233-4b23-9cbd-cf977dbb8a8b)
