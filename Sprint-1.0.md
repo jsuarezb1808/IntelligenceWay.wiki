@@ -5,6 +5,8 @@ As of the changes made to backlog, the main changes are:
 - ####  We changes the language of the requirements to english, as it's necessary to our delivery.
 
 As of the changes to architecture, we as a team had a meeting where we refined our existing project diagrams.
+![image](https://github.com/user-attachments/assets/f00af938-c233-4b23-9cbd-cf977dbb8a8b)
+![image](https://github.com/user-attachments/assets/e27c1c60-3d11-4302-9903-6966ebc79dc7)
 
 
 # 2. Meetings evidence
