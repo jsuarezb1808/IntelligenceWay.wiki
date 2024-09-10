@@ -1,44 +1,46 @@
-# July meetings
-## 25/7/2024
+# Sprint 0
+## July meetings
+### 25/7/2024
 ![image](https://github.com/user-attachments/assets/d2b1bcd2-69e6-4c4a-a349-9f6229498199)
 
-## 29/7/2024
+### 29/7/2024
 ![image](https://github.com/user-attachments/assets/824caba7-918d-465a-9072-22b65d7bbe5e)
 
-# August meetings
-## 6/8/2024
+## August meetings
+### 6/8/2024
 ![image](https://github.com/user-attachments/assets/9731ba51-8e64-4ac3-99d0-5c3d414a8bdc)
 
-## 9/8/2024
+### 9/8/2024
 ![image](https://github.com/user-attachments/assets/861a79b2-7a6e-4e5b-b27f-af59e9f61180)
 
-## 12/8/2024
+### 12/8/2024
 ![image](https://github.com/user-attachments/assets/8adcea4a-3f54-492d-8201-4e98fd3f761d)
 
-## 22/8/2024
+# Sprint 1
+### 22/8/2024
 ![image](https://github.com/user-attachments/assets/6d4ad7b3-a39b-4e25-abbc-cd0e07063ac5)
 
-## 29/8/2024
+### 29/8/2024
 ![image](https://github.com/user-attachments/assets/5938fcc6-cd6a-4c9e-9313-03a43dbc9724)
 
-# September meetings
+## September meetings
 
-## 1/9/2024
+### 1/9/2024
 ![image](https://github.com/user-attachments/assets/87d23514-b877-4bbb-8e00-24c145202927)
 
-## 2/9/2024
+### 2/9/2024
 ![image](https://github.com/user-attachments/assets/33ee114a-98c6-4649-8f59-d238cbdb1cae)
 
-## 4/9/2024
+### 4/9/2024
 ![image](https://github.com/user-attachments/assets/481d1c28-7f89-490f-a99f-2bbc21dd22c1)
 
-## 5/9/2024
+### 5/9/2024
 ![image](https://github.com/user-attachments/assets/d4f2fb79-f581-41cb-8c18-8362497a8e40)
 
-## 7/9/2024
+### 7/9/2024
 ![image](https://github.com/user-attachments/assets/5f910936-a771-4029-b203-6a415b88cbd3)
 
-## 9/9/2024
+### 9/9/2024
 ![image](https://github.com/user-attachments/assets/11edc7ec-b276-47ae-8268-26f954b20fe0)
 
 
