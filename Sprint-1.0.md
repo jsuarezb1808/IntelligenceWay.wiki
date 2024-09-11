@@ -1,4 +1,4 @@
-# 1. Backlog and architecture updates -> Camilo Ortegon
+# 1. Backlog and architecture updates
 As of the changes made to backlog, the main changes are:
 - 3 new requirements added: #17, #18 and #19. They go around other existing requirement, they were necessary to the project because we planned to give some features that weren't documented.  
 - 1 deleted requeriment: #7. It was redundant to one of the other requirements, so it didn't give any extra value to our project.
@@ -13,7 +13,7 @@ On the other hand, we made some changes to architecture, we as a team had a meet
 We decided to create a different wiki to post all the evidences of our meetings as a team, as well as the meetings with our product owner.
 This decision was made because the different images and dates can be a little difficult to read on a single wiki, along with all the other content belonging to this sprint.
 You can find the wiki here: [Meetings evidence](https://github.com/jsuarezb1808/IntelligenceWay/wiki/Meetings-evidence)
-# 3. Plan de Negocios -> Daniel Garcia 12:00 PM
+# 3. Plan de Negocios -> Daniel Garcia
 # 4. Prototipos Funcionales/Semi -> Daniel Cruz y Jhesid 12:00 PM
 # 5. Diseño de casos de prueba funcionales -> Jhesid 
 # 6. Checklist calidad de software -> Daniel Cruz
