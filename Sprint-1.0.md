@@ -1,6 +1,6 @@
 # 1. Backlog and architecture updates
 As of the changes made to backlog, the main changes are:
-- 3 new requirements added: #17, #18 and #19. They go around other existing requirement, they were necessary to the project because we planned to give some features that weren't documented.  
+- 4 new requirements added: #17, #18, #19 and #20. They go around other existing requirement, they were necessary to the project because we planned to give some features that weren't documented.  
 - 1 deleted requeriment: #7. It was redundant to one of the other requirements, so it didn't give any extra value to our project.
 - We changes the language of the requirements to english, as it's necessary to our delivery.
 
