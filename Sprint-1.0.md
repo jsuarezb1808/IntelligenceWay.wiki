@@ -17,58 +17,55 @@ You can find the wiki here: [Meetings evidence](https://github.com/jsuarezb1808/
 # 4. Functional prototypes
  [Functional Prototype Figma](https://www.figma.com/proto/U6RuyzkDBVtu0mB8v2fRH7/Figma-basics?node-id=601-12&node-type=frame&t=KZuMRhD62IfMZPv4-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202&starting-point-node-id=601%3A12)
 # 5. Diseño de casos de prueba funcionales -> Jhesid 
-# 6. Checklist calidad de software
-## Análisis estático de codigo
+# 6. Software Quality Checklist
+
+## Static Code Analysis
+
 ### SonarQube:
-Decidimos utilizar esta herramienta para el análisis estático de código ya que es una de las populares, ofrece análisis completo y detallado, además de tener una comunidad bastante activa. También ofrece compatibilidad con varios lenguajes lo cual nos será útil y también ofrece una fácil integración
-## Estándares de Nombramiento
+We decided to use this tool for static code analysis as it is one of the most popular options, offering comprehensive and detailed analysis. Additionally, it has a very active community. It supports multiple programming languages, which will be useful for us, and also offers easy integration.
 
-Estructura del Proyecto
-Backend (Django)
-Framework: Django
-Lenguaje: Python
-Estructura de Archivos
-Carpeta Principal: IntelligenceWay/
+## Naming Standards
 
+### Project Structure
 
-Carpeta de Aplicación: route/
+#### Backend (Django)
+- Framework: Django
+- Language: Python
+- File Structure:
+  - Main Folder: `IntelligenceWay/`
+  - Application Folder: `route/`
 
-Plantillas (Templates)
+#### Templates
+- base.html
+- index.html
 
-base.html
-index.html
+#### Frontend (React)
+- Framework: React
+- Language:JavaScript
+- File Structure:
+  - Public Folder: `public/`
+    - index.html
+    - robots.txt
+  - Source Code Folder: `src/`
 
-Frontend (React)
-Framework: React
-Lenguaje: JavaScript
-Estructura de Archivos
-Carpeta Pública: public/
+### Configuration and Dependencies
 
-index.html
-robots.txt
+#### Backend (Django)
+- Configuration File: `IntelligenceWay/settings.py`
+- Dependencies: `requirements.txt`
+  - django
+  - djangorestframework
+  - Bootstrap
 
-Carpeta de Código Fuente: src/
+#### Frontend (React)
+- Configuration File: `package.json`
 
+## Coding Standards
 
-Configuración y Dependencias
-Backend (Django)
-Archivo de Configuración: IntelligenceWay/settings.py
+#### Backend (Django)
+- Language: Python
+- Structure: Modular, following Django's standard structure with centralized configuration in `settings.py`.
 
-
-Dependencias: requirements.txt
-
-django
-djangorestframework
-Bootstrap
-
-Frontend (React)
-Archivo de Configuración: package.json
-
-
-Estándares de Codificación
-Backend (Django)
-Lenguaje: Python
-Estructura: Modular, siguiendo la estructura estándar de Django con configuración centralizada en settings.py.
-Frontend (React)
-Lenguaje: JavaScript
-Estructura: Modular, siguiendo la estructura estándar de Create React App con componentes y estilos separados.
+#### Frontend (React)
+- Language: JavaScript
+- Structure: Modular, following the standard Create React App structure with separated components and styles.
