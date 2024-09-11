@@ -14,8 +14,8 @@ We decided to create a different wiki to post all the evidences of our meetings 
 This decision was made because the different images and dates can be a little difficult to read on a single wiki, along with all the other content belonging to this sprint.
 You can find the wiki here: [Meetings evidence](https://github.com/jsuarezb1808/IntelligenceWay/wiki/Meetings-evidence)
 # 3. Plan de Negocios -> Daniel Garcia
-# 4. Prototipos Funcionales/Semi
- [Prototipo Semi-Funcional Figma](https://www.figma.com/proto/U6RuyzkDBVtu0mB8v2fRH7/Figma-basics?node-id=601-12&node-type=frame&t=KZuMRhD62IfMZPv4-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202&starting-point-node-id=601%3A12)
+# 4. Functional prototypes
+ [Functional Prototype Figma](https://www.figma.com/proto/U6RuyzkDBVtu0mB8v2fRH7/Figma-basics?node-id=601-12&node-type=frame&t=KZuMRhD62IfMZPv4-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202&starting-point-node-id=601%3A12)
 # 5. Diseño de casos de prueba funcionales -> Jhesid 
 # 6. Checklist calidad de software
 ## Análisis estático de codigo
