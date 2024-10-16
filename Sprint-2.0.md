@@ -164,10 +164,6 @@ On the other hand, we made some changes to the architecture. As a team, we held 
 ![image](https://github.com/user-attachments/assets/f00af938-c233-4b23-9cbd-cf977dbb8a8b)
 ![image](https://github.com/user-attachments/assets/e27c1c60-3d11-4302-9903-6966ebc79dc7)
 
-# 2. Meetings evidence
-We decided to create a separate wiki to post all the evidence of our team meetings, as well as the meetings with our product owner.
-This decision was made because the different images and dates can be difficult to read in a single wiki, along with all the other content belonging to this sprint.
-You can find the wiki here: [Meetings evidence](https://github.com/jsuarezb1808/IntelligenceWay/wiki/Meetings-evidence)
 
 # 3. Business Plan
 
