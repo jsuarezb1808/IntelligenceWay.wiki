@@ -18,6 +18,10 @@ With the decision to organize everything, we realized that we would also need to
 
 # Backlog update.
 Due to the challenges we faced in the previous sprint, many of the prior requirements had to be carried over to this sprint. At times, this resulted in an overwhelming number of requirements in progress, which reflects poor practice on our part. However, we managed to develop these requirements in a more organized manner and made progress. Nonetheless, we still have two outstanding requirements: one due to its complexity and the other because a final functionality was not implemented.
+
+### Before
+![image](https://github.com/user-attachments/assets/92dfd5d2-20c8-497e-8fc5-b8baa0742e45)
+### After
 ![image](https://github.com/user-attachments/assets/5bdec5db-0743-4347-89bf-25c1163c0161)
 
 # Evidence of ceremonies.
@@ -40,8 +44,6 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 
 ### LearningPath #15
 ![image](https://github.com/user-attachments/assets/3559a3aa-8fea-4195-8356-2863c1e701db)
-![image](https://github.com/user-attachments/assets/652afed3-0472-47f9-967e-0164d9cf5005)
-
 ### Create new route #17
 ![image](https://github.com/user-attachments/assets/19774ef7-a958-4840-9cb6-705117b0705e)
 ![image](https://github.com/user-attachments/assets/4b658976-ac38-447b-8293-28dc48fd3740)
@@ -49,8 +51,6 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 ### Form processing and creation #18 & #20
 ![image](https://github.com/user-attachments/assets/d1607d78-4743-40f8-8c1d-20c9d4b2df75)
 ![image](https://github.com/user-attachments/assets/89a70872-57cb-465b-b8b6-ec7d233a55e6)
-![image](https://github.com/user-attachments/assets/cc820186-d745-40d0-9480-279b90cd75a3)
-
 
 
  
