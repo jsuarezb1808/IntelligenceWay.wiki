@@ -21,3 +21,27 @@ Con la decisión de organizar todo nos dimos cuenta que también habría que cam
 # Mejoras de elementos calidad de software
 # Mejora plan de negocios
 # Protocolo pruebas usuarios finales
+## Objetivo principal
+Evaluar la usabilidad de la aplicación web para garantizar una experiencia eficaz, eficiente y satisfactoria para los usuarios finales. Además de poder dar de manera correcta una ruta de aprendizaje para el usuario 
+
+## Logística de la prueba 	
+Las pruebas que queremos hacer es que el usuario sea capaz de responder el cuestionario de manera efectiva y cuando el usuario sea capaz de responderlas que en la pagina principal se redirija con la ruta que sea apropiada para el. Después de crearla entrar a la ruta y ver todos los recursos disponibles que sea capaz de darle al link y sea redirigido al recurso en cuestión. Como funcionalidades aparte el usuario también debería poder intuitivamente eliminar una ruta, añadir a favorito una ruta y poder enviar un reporte de un recurso.
+
+Después de esta prueba operacional se le harán preguntas logísticas para saber si el usuario se sintió cómodo, se cree que fue intuitivo y en general como fue la experiencia de uso de la aplicación
+
+Lugar: Universidad EAFIT y Aldea de Riobamba
+Fecha: Lunes 21 de Octubre 2024 
+Duración: 15 Min por persona
+Personas:
+-	Personal prueba:
+-	Usuarios finales: para los usuarios finales tenemos pensado hacerle la prueba a estudiantes y profesores de la universidad EAFIT, además de familiares que cercanos a nosotros
+-	Moderador: Persona encargada de guiar a los usuarios durante la prueba, esto para evitar conflictos y demoras (no afectara el resultado final de creación de ruta y seguimiento natural del usuario)
+-	Personal técnico:
+-	Analista de datos: Persona encargada de ver los resultados finales de usuario y dar una conclusión final
+-	Observador: persona encargada de durante la prueba ver el comportamiento del usuario 
+Equipos:
+-	Dispositivos: usaremos la página web con ordenadores
+-	Encuestas: Al finalizar haremos una encuesta a el usuario para ver la satisfacción y usabilidad de la aplicación
+-	Cronometro: Para poder medir el tiempo en el que el usuario se demora haciendo tareas especificas y el tiempo total
+
+
