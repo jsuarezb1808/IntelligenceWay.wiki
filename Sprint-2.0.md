@@ -29,17 +29,17 @@ Las pruebas que queremos hacer es que el usuario sea capaz de responder el cuest
 
 Después de esta prueba operacional se le harán preguntas logísticas para saber si el usuario se sintió cómodo, se cree que fue intuitivo y en general como fue la experiencia de uso de la aplicación
 
-Lugar: Universidad EAFIT y Aldea de Riobamba
-Fecha: Lunes 21 de Octubre 2024 
-Duración: 15 Min por persona
-Personas:
--	Personal prueba:
+### Lugar: Universidad EAFIT y Aldea de Riobamba
+### Fecha: Lunes 21 de Octubre 2024 
+### Duración: 15 Min por persona
+## Personas:
+### Personal prueba:
 -	Usuarios finales: para los usuarios finales tenemos pensado hacerle la prueba a estudiantes y profesores de la universidad EAFIT, además de familiares que cercanos a nosotros
 -	Moderador: Persona encargada de guiar a los usuarios durante la prueba, esto para evitar conflictos y demoras (no afectara el resultado final de creación de ruta y seguimiento natural del usuario)
--	Personal técnico:
+### Personal técnico:
 -	Analista de datos: Persona encargada de ver los resultados finales de usuario y dar una conclusión final
 -	Observador: persona encargada de durante la prueba ver el comportamiento del usuario 
-Equipos:
+### Equipos:
 -	Dispositivos: usaremos la página web con ordenadores
 -	Encuestas: Al finalizar haremos una encuesta a el usuario para ver la satisfacción y usabilidad de la aplicación
 -	Cronometro: Para poder medir el tiempo en el que el usuario se demora haciendo tareas especificas y el tiempo total
