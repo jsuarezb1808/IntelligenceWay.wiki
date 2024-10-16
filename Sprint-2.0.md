@@ -14,6 +14,7 @@ With the decision to organize everything, we realized that we would also need to
 ![image](https://github.com/user-attachments/assets/2b9fabcf-8666-499c-8dfd-31d6bfe18fb2)
 
 # Backlog update.
+### FALTA
 # Evidence of ceremonies.
 As we mentioned in the previous meeting, all meetings are stored on a specific page to avoid conflicts (too many images and text). Therefore, on the ceremony evidence page, you will find everything.
 
