@@ -6,7 +6,7 @@ Teníamos un pequeño monolito en cuanto a el proyecto entero en si, así que de
 ANTES= 
 ![image](https://github.com/user-attachments/assets/fe707a13-274b-4d7b-880e-461a4cd0a234)
 
-Con la decisión de organizar todo nos dimos cuenta que también habría que cambiar alguna que otra funcionalidad, en resumen la arquitectura queda asi:
+### Con la decisión de organizar todo nos dimos cuenta que también habría que cambiar alguna que otra funcionalidad, en resumen la arquitectura queda asi:
 ## Actual
 ![image](https://github.com/user-attachments/assets/2b9fabcf-8666-499c-8dfd-31d6bfe18fb2)
 
