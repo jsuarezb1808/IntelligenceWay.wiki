@@ -1,82 +1,80 @@
-# Producto de software con las funcionalidades.
-# Actualización de la arquitectura.
-## Antiguo
+# Software product with functionalities.
+# Architecture update.
+## Previous
 ![image](https://github.com/user-attachments/assets/36c4fcde-1246-48a0-bb0f-bac94a35ff4e)
 
-Teníamos un pequeño monolito en cuanto a el proyecto entero en si, así que decidimos organizar y cambiar de manera abrupta como estaba diseñada la aplicacion
-### ANTES= 
+We had a small monolith regarding the entire project itself, so we decided to organize and drastically change how the application was designed.
+
+### BEFORE=
 ![image](https://github.com/user-attachments/assets/fe707a13-274b-4d7b-880e-461a4cd0a234)
 
-Con la decisión de organizar todo nos dimos cuenta que también habría que cambiar alguna que otra funcionalidad, en resumen la arquitectura queda asi:
+With the decision to organize everything, we realized that we would also need to change some functionalities. In summary, the architecture now looks like this:
 
-
-## Actual
+## Current
 ![image](https://github.com/user-attachments/assets/2b9fabcf-8666-499c-8dfd-31d6bfe18fb2)
 
-# Actualización del BackLog.
-# Evidencia de las ceremonias.
-Como dijimos en la reunión anterior todas las reuniones quedan en una pagina especifica para evitar conflictos (muchas imágenes y texto). Entonces en la pagina de evidencia de ceremonias se encontrara todo
+# Backlog update.
+# Evidence of ceremonies.
+As we mentioned in the previous meeting, all meetings are stored on a specific page to avoid conflicts (too many images and text). Therefore, on the ceremony evidence page, you will find everything.
 
-# Casos de prueba diseñados.
-# Reporte de errores.
-# Pruebas automáticas
-# Mejoras de elementos calidad de software
-# Mejora plan de negocios
-# Protocolo pruebas usuarios finales
-## Objetivo principal
-Evaluar la usabilidad de la aplicación web para garantizar una experiencia eficaz, eficiente y satisfactoria para los usuarios finales. Además de poder dar de manera correcta una ruta de aprendizaje para el usuario 
+# Designed test cases.
+# Error report.
+# Automated tests.
+# Improvements to software quality elements.
+# Improvement of the business plan.
+# Final user testing protocol.
 
-## Logística de la prueba 	
-Las pruebas que queremos hacer es que el usuario sea capaz de responder el cuestionario de manera efectiva y cuando el usuario sea capaz de responderlas que en la pagina principal se redirija con la ruta que sea apropiada para el. Después de crearla entrar a la ruta y ver todos los recursos disponibles que sea capaz de darle al link y sea redirigido al recurso en cuestión. Como funcionalidades aparte el usuario también debería poder intuitivamente eliminar una ruta, añadir a favorito una ruta y poder enviar un reporte de un recurso.
+## Main Objective
+Evaluate the usability of the web application to ensure an effective, efficient, and satisfactory experience for end users. Additionally, to correctly provide a learning path for the user.
 
-Después de esta prueba operacional se le harán preguntas logísticas para saber si el usuario se sintió cómodo, se cree que fue intuitivo y en general como fue la experiencia de uso de la aplicación
+## Test Logistics
+The tests we want to conduct are to ensure the user can effectively answer the questionnaire. When the user is able to respond, they will be redirected to the appropriate learning path from the main page. After creating the path, the user should be able to enter the path, view all available resources, click the link, and be redirected to the resource in question. Additionally, the user should intuitively be able to delete a path, add a path to favorites, and send a report about a resource.
 
-### Lugar: 
-Universidad EAFIT y Aldea de Riobamba
-### Fecha: 
-Lunes 21 de Octubre 2024 
-### Duración: 
-15 Min por persona
-## Personas:
-### Personal prueba:
--	Usuarios finales: para los usuarios finales tenemos pensado hacerle la prueba a estudiantes y profesores de la universidad EAFIT, además de familiares que cercanos a nosotros
--	Moderador: Persona encargada de guiar a los usuarios durante la prueba, esto para evitar conflictos y demoras (no afectara el resultado final de creación de ruta y seguimiento natural del usuario)
-### Personal técnico:
--	Analista de datos: Persona encargada de ver los resultados finales de usuario y dar una conclusión final
--	Observador: persona encargada de durante la prueba ver el comportamiento del usuario 
-### Equipos:
--	Dispositivos: usaremos la página web con ordenadores
--	Encuestas: Al finalizar haremos una encuesta a el usuario para ver la satisfacción y usabilidad de la aplicación
--	Cronometro: Para poder medir el tiempo en el que el usuario se demora haciendo tareas especificas y el tiempo total
+After this operational test, logistical questions will be asked to find out if the user felt comfortable, if they found it intuitive, and overall how the experience of using the application was.
 
-## Hipótesis, tareas y preguntas
+### Location:
+Universidad EAFIT and Aldea de Riobamba
+### Date:
+Monday, October 21, 2024
+### Duration:
+15 minutes per person
+## People:
+### Test personnel:
+- **End users**: For the end users, we plan to test students and professors from EAFIT University, as well as some family members close to us.
+- **Moderator**: A person responsible for guiding users through the test to avoid conflicts and delays (this will not affect the final result of the route creation and the user's natural progression).
+### Technical personnel:
+- **Data analyst**: A person responsible for reviewing the final user results and providing a final conclusion.
+- **Observer**: A person in charge of watching the user's behavior during the test.
+### Equipment:
+- **Devices**: We will use the webpage with computers.
+- **Surveys**: After the test, we will survey the user to assess their satisfaction and the usability of the application.
+- **Timer**: To measure how long the user takes to perform specific tasks and the total time.
 
-**Hipótesis 1**
-Los usuarios podrán completar el formulario de contacto sin necesitar asistencia.
-**Tarea:** Completar el formulario de contacto en la página principal.
+## Hypotheses, tasks, and questions
 
-**Pregunta:** ¿Entendiste claramente qué información se te estaba pidiendo en cada campo del formulario?
+**Hypothesis 1**  
+Users will be able to complete the contact form without assistance.  
+**Task**: Complete the contact form on the main page.  
+**Question**: Did you clearly understand what information was being asked for in each form field?
 
-**Hipótesis 2**
-Los usuarios identificarán fácilmente el menú de navegación para acceder a diferentes secciones del sitio web.
-**Tarea:** Navegar a la sección "Recursos" utilizando el menú principal.
-**Pregunta:** ¿Fue fácil identificar dónde debías hacer clic para acceder a la sección deseada?
+**Hypothesis 2**  
+Users will easily identify the navigation menu to access different sections of the website.  
+**Task**: Navigate to the "Resources" section using the main menu.  
+**Question**: Was it easy to identify where you needed to click to access the desired section?
 
+**Hypothesis 3**  
+Users will know how to add a path to their favorites without additional instructions.  
+**Task**: Add a path from the "Resources" section to favorites.  
+**Question**: Did you find the process of adding a path to your favorites intuitive? Where did you expect to find this option?
 
-**Hipótesis 3**
-Los usuarios sabrán cómo agregar una ruta a sus favoritos sin instrucciones adicionales.
-**Tarea:** Agregar una ruta  de la sección de "Recursos" a favoritos.
-**Pregunta:** ¿Te resultó intuitivo el proceso de añadir una ruta a tus favoritos? ¿Dónde esperabas encontrar la opción?
+**Hypothesis 4**  
+Users will know how to send a report about a problematic resource without additional instructions.  
+**Task**: Send a report about a resource you believe has an error or is misrepresented.  
+**Question**: Did you know where to go to report an issue? Was it easy for you to complete the report?
 
-**Hipótesis 4**
-Los usuarios sabrán cómo enviar un reporte sobre un recurso problemático sin instrucciones adicionales.
-**Tarea:** Enviar un reporte sobre un recurso que crees que tiene un error o está mal presentado.
-**Pregunta:** ¿Sabías dónde ir para reportar un problema? ¿Te resultó fácil completar el reporte?
-
-**Hipótesis 5**
-Los usuarios serán capaces de eliminar una ruta o recurso sin necesidad de asistencia.
-**Tarea:** Eliminar una ruta previamente guardada en su lista de recursos.
-**Pregunta:** ¿Fue fácil eliminar una ruta? ¿Te resultó intuitivo el proceso?
-
+**Hypothesis 5**  
+Users will be able to delete a path or resource without assistance.  
+**Task**: Delete a previously saved path from your list of resources.  
+**Question**: Was it easy to delete a path? Did you find the process intuitive?
 
 
