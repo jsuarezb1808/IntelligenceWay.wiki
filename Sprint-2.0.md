@@ -21,39 +21,40 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 ### FALTA
 # Error report.
 ## SEPT 14
-### BUG
+**BUG**
 Apparently, the Auth0 we initially tried to use to create users was causing compatibility issues, and we do not know why.
-### FIX
+**FIX**
 We decided to remove Auth0 and instead create a custom user model.
 
 ## SEPT 23
-### BUG
+**BUG**
 In the front-end, there was an incompatibility issue that prevented access to the user profile section.
-### FIX
+**FIX**
 We changed the front-end and better organized the routes to define and separate them properly.
 
 ## OCT 4
-### BUG
+**BUG**
 The `models.py` file was not directly related to the user, which made it impossible to create a custom user model and, as a result, new columns could not be added to it.
-### FIX
+**FIX**
 Once we managed to change the models, we realized that the incompatibility was in `settings.py`. We deleted the database, recreated the custom model, and applied the migrations.
 
 ## OCT 8
-### BUG
+**BUG**
 When trying to create values in the `user` table, the "content" column was giving compatibility errors, making it impossible to create a new route.
-### FIX
+**FIX**
 The incompatibility was due to using "integers" when we should have been using "reals" in the table. After making this change, it became possible to save the values, and the route was generated correctly.
 
 ## OCT 13
-### BUG
+**BUG**
 During the creation of the learning path, it was not being saved as the name of the path for the user, but instead, it was taking the user’s ID and replacing it with the name of the path.
-### FIX
+**FIX**
 We reversed a line of code so that the ID is now related to the actual path name, which ensures that the name is displayed correctly.
 
 
 # Automated tests.
 ### DANIEL GARCIA HACER
 # Improvements to software quality elements.
+### FALTA
 # Improvement of the business plan.
 ### DANIEL GARCIA HACER
 # Final user testing protocol.
