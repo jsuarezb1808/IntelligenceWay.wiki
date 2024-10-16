@@ -49,6 +49,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 ### Form processing and creation #18 & #20
 ![image](https://github.com/user-attachments/assets/d1607d78-4743-40f8-8c1d-20c9d4b2df75)
 ![image](https://github.com/user-attachments/assets/89a70872-57cb-465b-b8b6-ec7d233a55e6)
+![image](https://github.com/user-attachments/assets/cc820186-d745-40d0-9480-279b90cd75a3)
+
 
 
  
