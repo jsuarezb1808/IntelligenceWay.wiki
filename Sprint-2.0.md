@@ -15,6 +15,8 @@ Con la decisión de organizar todo nos dimos cuenta que también habría que cam
 
 # Actualización del BackLog.
 # Evidencia de las ceremonias.
+Como dijimos en la reunión anterior todas las reuniones quedan en una pagina especifica para evitar conflictos (muchas imágenes y texto). Entonces en la pagina de evidencia de ceremonias se encontrara todo
+
 # Casos de prueba diseñados.
 # Reporte de errores.
 # Pruebas automáticas
