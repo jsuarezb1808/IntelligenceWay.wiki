@@ -132,6 +132,10 @@ Verifies that user learning preferences can be successfully created with valid d
 Ensures that user learning preferences cannot be created with invalid values outside the allowed range. The system raises a validation error when invalid values are provided.
 ![image](https://github.com/user-attachments/assets/0cde195a-9c2b-4aa1-b007-c0dee47160ba)
 
+All test got succeed
+![image](https://github.com/user-attachments/assets/8194606f-7614-4162-915f-e92605efb8b3)
+
+
 
 # Improvements to software quality elements.
 ## Naming Conventions in the Django Project
