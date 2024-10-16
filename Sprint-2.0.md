@@ -94,6 +94,17 @@ We reversed a line of code so that the ID is now related to the actual path name
 # Automated tests.
 ### DANIEL GARCIA HACER
 # Improvements to software quality elements.
+## Naming Conventions in the Django Project
+
+In our Django project, we have decided to adopt the following naming conventions to ensure clarity and consistency in our code:
+
+- Functions and Classes: We will use Pascal Case for naming all functions and classes. This naming style helps to quickly differentiate between the types of elements in our code.
+
+- Variables: For variables, we will employ Camel Case. This choice is based on readability and common practice in many programming languages.
+
+It is important to note that, on certain occasions, Django requires the use of Snake Case, especially in model field names and variables in forms. In these cases, we will adhere to the framework's restrictions to ensure compatibility and proper functionality of the project.
+
+We also decided to utilize Codecy, an online static program analyzer, instead of the original proposition of using SonarQube. Here we have a screenshot of the platform:
 ![Codacy error report](https://github.com/jsuarezb1808/IntelligenceWay/blob/main/multimedia/codacy_screenshot%2010-16-24.png)
 
 
