@@ -54,27 +54,32 @@ Lunes 21 de Octubre 2024
 **Hipótesis 1**
 Los usuarios podrán completar el formulario de contacto sin necesitar asistencia.
 **Tarea:** Completar el formulario de contacto en la página principal.
+
 **Pregunta:** ¿Entendiste claramente qué información se te estaba pidiendo en cada campo del formulario?
 
 **Hipótesis 2**
 Los usuarios identificarán fácilmente el menú de navegación para acceder a diferentes secciones del sitio web.
 **Tarea:** Navegar a la sección "Recursos" utilizando el menú principal.
+
 **Pregunta:** ¿Fue fácil identificar dónde debías hacer clic para acceder a la sección deseada?
 
 
 **Hipótesis 3**
 Los usuarios sabrán cómo agregar una ruta a sus favoritos sin instrucciones adicionales.
 **Tarea:** Agregar una ruta  de la sección de "Recursos" a favoritos.
+
 **Pregunta:** ¿Te resultó intuitivo el proceso de añadir una ruta a tus favoritos? ¿Dónde esperabas encontrar la opción?
 
 **Hipótesis 4**
 Los usuarios sabrán cómo enviar un reporte sobre un recurso problemático sin instrucciones adicionales.
 **Tarea:** Enviar un reporte sobre un recurso que crees que tiene un error o está mal presentado.
+
 **Pregunta:** ¿Sabías dónde ir para reportar un problema? ¿Te resultó fácil completar el reporte?
 
 **Hipótesis 5**
 Los usuarios serán capaces de eliminar una ruta o recurso sin necesidad de asistencia.
 **Tarea:** Eliminar una ruta previamente guardada en su lista de recursos.
+
 **Pregunta:** ¿Fue fácil eliminar una ruta? ¿Te resultó intuitivo el proceso?
 
 
