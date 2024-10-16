@@ -38,6 +38,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 
 ### Learning Preferences #13
 ![image](https://github.com/user-attachments/assets/d02b1a6e-f316-42e8-96fd-b971874f517d)
+![image](https://github.com/user-attachments/assets/06090d1d-6ac2-4a1c-a09f-e2d10ac31509)
+
 ### New educational Material #14
 ![image](https://github.com/user-attachments/assets/87cc4359-c3d8-45dc-9a1c-b04f37e9bfb2)
 ![image](https://github.com/user-attachments/assets/5e266422-c138-4971-8d05-2d851551d650)
