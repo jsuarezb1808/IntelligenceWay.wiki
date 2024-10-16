@@ -59,5 +59,7 @@ no encontramos foto de ese dia entonces prueba del chat
 
 ### 5/10/2024
 ### 10/10/2024
-### 14/10/2024
+
 ### 15/10/2024
+![image](https://github.com/user-attachments/assets/5c7fe76b-09d4-4724-a978-51a04b855d15)
+
