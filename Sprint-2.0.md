@@ -40,6 +40,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 
 ### LearningPath #15
 ![image](https://github.com/user-attachments/assets/3559a3aa-8fea-4195-8356-2863c1e701db)
+![image](https://github.com/user-attachments/assets/652afed3-0472-47f9-967e-0164d9cf5005)
+
 ### Create new route #17
 ![image](https://github.com/user-attachments/assets/19774ef7-a958-4840-9cb6-705117b0705e)
 ![image](https://github.com/user-attachments/assets/4b658976-ac38-447b-8293-28dc48fd3740)
