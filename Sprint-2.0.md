@@ -152,8 +152,131 @@ We also decided to utilize Codecy, an online static program analyzer, instead of
 ![Codacy error report](https://github.com/jsuarezb1808/IntelligenceWay/blob/main/multimedia/codacy_screenshot%2010-16-24.png)
 in this case, except for the issue highlighted in blue these critical issues can be resolved by packing the the data to be passed to the function in an object and then unpacking them inside of the function, in this case outside of the issue highlighted in blue due to the constraints in time we will not be working on these issues       
 
-# Improvement of the business plan.
-### DANIEL GARCIA HACER
+#  business plan.
+
+# 1. Backlog and architecture updates
+As of the changes made to backlog, the main changes are:
+- 4 new requirements added: #17, #18, #19, and #20. They surround other existing requirements, and they were necessary for the project because we planned to include features that weren't previously documented.  
+- 1 deleted requirement: #7. It was redundant to another requirement, so it didn't add any extra value to our project.
+- We changed the language of the requirements to English, as it's necessary for our delivery.
+
+On the other hand, we made some changes to the architecture. As a team, we held a meeting where we refined our existing project diagrams, more specifically the class diagram and DB diagram.
+![image](https://github.com/user-attachments/assets/f00af938-c233-4b23-9cbd-cf977dbb8a8b)
+![image](https://github.com/user-attachments/assets/e27c1c60-3d11-4302-9903-6966ebc79dc7)
+
+# 2. Meetings evidence
+We decided to create a separate wiki to post all the evidence of our team meetings, as well as the meetings with our product owner.
+This decision was made because the different images and dates can be difficult to read in a single wiki, along with all the other content belonging to this sprint.
+You can find the wiki here: [Meetings evidence](https://github.com/jsuarezb1808/IntelligenceWay/wiki/Meetings-evidence)
+
+# 3. Business Plan
+
+## Business Description
+The proposed platform is a personalized learning system designed to optimize users' knowledge acquisition processes by adapting to their individual styles and preferences. Its value proposition lies in offering adaptive learning paths that dynamically adjust to users' progress and preferences, providing a unique and effective educational experience. This personalized approach solves the problem of traditional teaching methods that do not account for differences in learning styles, offering a solution that significantly improves efficiency and effectiveness in the educational process.
+
+### Founders/Management Team
+The group consists of the 4 systems engineering students from EAFIT University, who will be the founders and the future managers of this project. We expect the platform to be launched by the end of the 2024-2 semester.
+
+### Products/Services
+The main product is an educational platform that differentiates itself by its ability to personalize educational content through adaptive learning paths. The key innovation lies in using learning paths to automatically adjust content to users' needs, based on their progress and preferred learning style (visual, auditory, text-based, etc.). This represents a unique approach in the market, offering a more dynamic and flexible solution compared to other platforms that provide static, non-adaptive content. Additionally, this approach aligns with current demands for personalization in education.
+
+### Target Market
+The target market for this platform includes students, educational institutions, professional training organizations, and educational content creators. These users seek a learning experience that fits their individual needs, a niche that this platform efficiently addresses. The typical profile includes higher education students and adults in continuous education, as well as companies seeking to train their employees more effectively. The product also has the potential to attract educators who want to offer more personalized and flexible teaching.
+Competitors
+We face competition from significant players in the online learning space, such as Coursera, Udemy, Khan Academy, and EdX. However, the platform's differentiating factor is its ability to adapt educational content to users' individual preferences, something that traditional competitors do not offer in such depth.
+
+### Short- and Long-Term Goals
+In the short term, the primary goal is to develop and implement the personalization algorithms that will allow the platform to adapt to each user's needs. This includes pilot tests to ensure that the recommendation and adaptation system works correctly. In the long term, the vision is to expand the platform to a broader audience.
+
+## Business Description
+History and Background
+The platform emerged in response to SoftServe due to the growing demand for personalization in education, driven by technological evolution and the recognition that traditional methods do not adapt to individuals' diverse learning styles.
+
+### Mission and Vision
+The mission of this platform is to transform the knowledge acquisition process by offering a fully personalized learning experience adapted to each user's individual styles. By using adaptive learning paths, the platform seeks to optimize learning, allowing users to learn at their own pace and more efficiently.  
+The long-term vision is to become the global standard in personalized learning platforms, integrating advanced technologies such as artificial intelligence to continuously adapt to the changing needs of students and organizations. The goal is for this platform to not only be an educational product but a system that evolves with each user and guides them throughout their learning journey, regardless of their educational or professional context.
+
+### Values
+The values guiding the development and operation of this business are centered around personalization, innovation, and adaptability.
+
+## Market Analysis
+
+### Market Research
+The market research conducted for this platform focused on exploring the growing demand for personalized and adaptive learning solutions at EAFIT University, surveying 50 students, of which 39 stated they would continuously use the platform if it were launched.
+
+### Market Segmentation
+The market segmentation identified two main segments: higher education students seeking platforms that adapt to their individual learning paces, and professionals who require continuous training throughout their careers.
+
+### Target Customers
+The platform's target customers value personalization and flexibility over traditional learning solutions. Students and professionals seek platforms that can offer learning paths tailored to their pace, preferences, and individual styles. Data shows that these users especially value platforms that provide content adapted to their progress and learning.
+
+### Competitor Analysis
+The online learning sector has expanded considerably over the last decade, with the emergence of multiple platforms offering various approaches to digital learning. Each has strengths and weaknesses that reflect unique strategies for attracting different market segments, from students in academic training to professionals seeking continuous development.  
+Platforms such as Coursera, Udemy, Khan Academy, LinkedIn Learning, Pluralsight, and edX are some of the most influential players in the online learning ecosystem. Generally, these platforms share key strengths, such as offering a wide range of content across various disciplines and the possibility of certification, making them attractive options for professionals looking to improve their skills and increase job opportunities. They also offer a high degree of flexibility in accessing content, allowing users to learn at their own pace. However, from a personalization and user-adaptation perspective, several opportunities for improvement become evident.  
+Most of these platforms offer a standardized learning experience. Although some, like LinkedIn Learning or Coursera, present recommendations based on the user's profile, these suggestions do not reach the deep level of personalization necessary to adapt content to the learning style, pace, or individual preferences of each student. In particular, users who require dynamic and adaptive learning paths, where content changes according to their progress and abilities, find few solutions. The learning paths offered by these platforms are predefined and static, limiting the possibility of improving knowledge retention and user motivation through a more flexible approach.  
+On the other hand, content quality varies considerably across these platforms. Udemy, for example, while offering a vast range of courses, allows anyone to create and sell content, leading to inconsistency in educational quality. In contrast, platforms like Pluralsight and Coursera offer much more controlled content designed by experts in their respective fields, but they lack robust mechanisms to adapt the experience to individual needs beyond selecting courses by difficulty level or topic.  
+The proposed platform clearly differentiates itself from existing competitors by focusing on deep personalization and adaptability of learning paths, adjusting to individual learning styles and preferences. While platforms like Coursera, Udemy, and LinkedIn Learning offer vast amounts of content, they do not provide a level of personalization that adapts learning to each student's pace and style.  
+The key opportunity lies in offering a more personalized and adaptive experience using artificial intelligence to adjust content according to each user's progress and learning style.
+
+## Product or Service
+Product/Service Description
+The proposed platform is a personalized learning system that adjusts users' learning paths based on their learning style, preferences, and progress pace, ensuring they can learn in the way that best suits their needs. Key benefits include greater knowledge retention, total flexibility in accessing content, and the ability to learn at their own pace, providing a more effective and user-centered educational experience.
+
+### Value Proposition
+The platform's value proposition is its ability to solve the lack of personalization in current learning platforms. By offering an adaptive approach, the platform not only improves the efficiency of the learning process but also ensures that each user can learn in a way that is most effective for them, significantly increasing their success.
+
+### Product Life Cycle
+The product life cycle begins with conception and ideation, where a problem is identified, and the value proposition is defined. Then, in the development phase, the backend (Django) and frontend (React) are designed and programmed, configuring necessary dependencies, and creating databases and APIs.  
+In the testing and validation phase, unit and integration tests are conducted to ensure the product functions correctly. Static analysis tools are also used to detect errors, and the product is validated with users or peers.
+
+## Marketing and Sales Strategy
+### Marketing Plan:
+Our strategy will be highly focused and specific, starting with a campaign targeting a key audience: universities. We will begin at EAFIT, where we will host a series of in-person events and dynamic live demonstrations. In these spaces, students will experience firsthand the distinctive advantages of the platform. It won’t be just a presentation; these activities will be accompanied by exclusive promotions. What student could resist a free trial period? That’s exactly what we’ll offer – a clear incentive for them to register immediately. Additionally, we will foster partnerships with key professors, inviting them to integrate the platform as an additional resource for their classes. Of course, we won’t forget advertising. We’ll strategically use university spaces: posters, internal network posts, all aimed at strengthening our presence. The ultimate goal is clear and direct: to establish a strong base on campus that will allow us to naturally expand to other universities.
+
+At the same time, we will not stand still. We will launch workshops and webinar campaigns aimed at both students and professionals. Universities like UPB and Universidad Nacional will be our next targets. Here, we won’t just talk, we’ll show. We will demonstrate how the platform, with its personalized focus, can transform users' learning experiences. Additionally, the free webinars we offer will focus on key topics about personalized learning.
+
+Now, digital presence is crucial. For this, we will create Instagram and TikTok accounts, where we will produce engaging, relevant, and clever content. We know how powerful it can be to leverage virality and current trends, and that will be our focus. This way, we will naturally capture the attention of our audience, showcasing the advantages of personalized learning while maximizing interaction and audience reach.
+
+### Sales and Distribution:
+The platform will be exclusively accessible through a website. Here, users will be able to register easily and start using the service right away. And, very importantly: we will not develop a mobile app. We will focus on ensuring that the web experience is flawless and minimalistic. We will also seek collaboration opportunities with educational institutions, offering group licenses at preferential rates so they can integrate the platform into their teaching resources.
+
+### Pricing Strategy:
+
+We will adopt a freemium model. In the free version, users will have access to 3 learning paths simultaneously, although with integrated ads. On the other hand, the premium version, which will cost just $4.99 every 3 months, will allow access to 10 simultaneous learning paths without ad interruptions, providing a smoother, more flexible, and personalized experience. An offer that will surely make many users consider upgrading to the premium plan.
+
+
+## Finance
+### Whats in the sheets
+
+User Growth: The platform anticipates steady growth, with a user base split into 90% freemium users and 10% premium subscribers. This growth is critical in driving both revenue and increasing operational costs over time.
+
+Revenue Streams: The platform leverages a freemium model, generating income through a combination of low-cost freemium users and higher-paying premium subscribers. Early revenues are bolstered by an initial budget, but over time, user subscription growth is essential to sustain and scale operations.
+
+Cost Structure: The financial model includes both fixed and variable costs. Fixed costs, such as hosting, maintenance, and advertising, remain constant, while variable costs, including server usage and additional advertising, scale with user numbers. Managing these costs will be critical to achieving profitability.
+
+Profitability: Initially, the business benefits from a substantial starting budget, leading to early profits. However, as user numbers grow and variable costs increase, the projection shows a negative profit trend. To achieve sustained profitability, the platform must scale its premium user base and carefully manage rising costs.
+
+
+[plan_negocios_simulacion.xlsx](https://github.com/user-attachments/files/17400896/plan_negocios_simulacion.xlsx)
+
+
+
+
+## Implementation
+### Timeline
+The timeline we’ve designed is realistic and aligned with our capabilities and limitations as students. We have identified key milestones and assigned deadlines that, while tight, are achievable within our academic and personal responsibilities. To ensure everything is within reach for our team, we have simplified several phases of the project, focusing on the most critical functionalities for the platform's success, allowing us to meet deadlines without compromising product quality. Although the timeline for full development could be longer in a professional environment, we have reduced complexity to make it manageable in a student context.
+
+### Key Milestones
+The key milestones of the project are well defined and achievable within the timeframe we’ve set. These milestones include the initial platform design, the implementation of basic functionalities, the creation of personalized learning paths, and a final testing phase. Each of these milestones is measurable and has a clear impact on the project's progress. Since we are simplifying the project's
+
+
+
+
+
+
+
+
+
 # Final user testing protocol.
 
 ## Main Objective
