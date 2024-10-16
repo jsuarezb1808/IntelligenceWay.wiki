@@ -24,6 +24,7 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 **BUG**
 Apparently, the Auth0 we initially tried to use to create users was causing compatibility issues, and we do not know why.
 **FIX**
+
 We decided to remove Auth0 and instead create a custom user model.
 
 ## SEPT 23
