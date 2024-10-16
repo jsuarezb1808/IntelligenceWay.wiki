@@ -118,7 +118,7 @@ It is important to note that, on certain occasions, Django requires the use of S
 
 We also decided to utilize Codecy, an online static program analyzer, instead of the original proposition of using SonarQube. Here we have a screenshot of the platform:
 ![Codacy error report](https://github.com/jsuarezb1808/IntelligenceWay/blob/main/multimedia/codacy_screenshot%2010-16-24.png)
-
+in this case, except for the issue highlighted in blue these critical issues can be resolved by packing the the data to be passed to the function in an object and then unpacking them inside of the function, in this case outside of the issue highlighted in blue due to the constraints in time we will not be working on this issue       
 
 # Improvement of the business plan.
 ### DANIEL GARCIA HACER
