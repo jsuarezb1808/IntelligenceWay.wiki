@@ -22,7 +22,11 @@ With the decision to organize everything, we realized that we would also need to
 As we mentioned in the previous meeting, all meetings are stored on a specific page to avoid conflicts (too many images and text). Therefore, on the ceremony evidence page, you will find everything.
 
 # Designed test cases.
-### FALTA
+### Create LogIn and SignUp #4 & #5
+![image](https://github.com/user-attachments/assets/5466726a-27a3-4582-9a59-eef758750796)
+
+
+
 
 # Error report.
 ## SEPT 14
