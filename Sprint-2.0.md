@@ -104,7 +104,35 @@ We reversed a line of code so that the ID is now related to the actual path name
 
 
 # Automated tests.
-### DANIEL GARCIA HACER
+ ### test_create_user_with_valid_data:
+ Verifies that a user can be successfully created with valid data, and ensures that the password is correctly set and can be checked.
+![image](https://github.com/user-attachments/assets/3b82b48b-becc-4aca-878a-9831b1549542)
+
+### test_user_login_with_correct_credentials:
+Confirms that a user can successfully log in when using correct email and password credentials.
+![image](https://github.com/user-attachments/assets/8a496854-2993-4432-ab4c-d94d5e0285c8)
+
+### test_user_login_with_incorrect_credentials:
+Ensures that a user cannot log in with incorrect credentials, verifying the login process rejects wrong passwords.
+![image](https://github.com/user-attachments/assets/d5d4a233-f366-4bd2-a2f7-b329c77c9ce4)
+
+### test_create_route_with_valid_data:
+Verifies that a learning route can be successfully created with valid data, including assigning an author, content, and tags. Confirms that the route and its related content are saved correctly.
+![image](https://github.com/user-attachments/assets/5f344510-6a95-4861-80b9-625bf481f716)
+
+### test_mark_route_as_completed:
+Ensures that a learning route can be marked as completed, and verifies that the completion status is updated correctly in the database.
+![image](https://github.com/user-attachments/assets/b4ce99e6-5f0a-4347-bd6e-ca9cdcd10c3e)
+
+### test_create_valid_preferences:
+Verifies that user learning preferences can be successfully created with valid data, ensuring that all preference values are correctly stored in the database. (ModeloAprendizajeUsuario.objects start in 1 when you create an user)
+![image](https://github.com/user-attachments/assets/7cbb59de-0545-4b60-af91-fb22d5d37433)
+
+### test_invalid_preferences_values:
+Ensures that user learning preferences cannot be created with invalid values outside the allowed range. The system raises a validation error when invalid values are provided.
+![image](https://github.com/user-attachments/assets/0cde195a-9c2b-4aa1-b007-c0dee47160ba)
+
+
 # Improvements to software quality elements.
 ## Naming Conventions in the Django Project
 
