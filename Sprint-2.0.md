@@ -24,6 +24,12 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 # Designed test cases.
 ### Create LogIn and SignUp #4 & #5
 ![image](https://github.com/user-attachments/assets/5466726a-27a3-4582-9a59-eef758750796)
+### Delete Learning Route #8 & # 19
+![image](https://github.com/user-attachments/assets/941ee586-bfbc-427f-860f-fda8a2fc85d0)
+### Learning Path #15
+ 
+
+
 
 
 
