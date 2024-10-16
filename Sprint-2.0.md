@@ -154,15 +154,7 @@ in this case, except for the issue highlighted in blue these critical issues can
 
 #  business plan.
 
-# 1. Backlog and architecture updates
-As of the changes made to backlog, the main changes are:
-- 4 new requirements added: #17, #18, #19, and #20. They surround other existing requirements, and they were necessary for the project because we planned to include features that weren't previously documented.  
-- 1 deleted requirement: #7. It was redundant to another requirement, so it didn't add any extra value to our project.
-- We changed the language of the requirements to English, as it's necessary for our delivery.
 
-On the other hand, we made some changes to the architecture. As a team, we held a meeting where we refined our existing project diagrams, more specifically the class diagram and DB diagram.
-![image](https://github.com/user-attachments/assets/f00af938-c233-4b23-9cbd-cf977dbb8a8b)
-![image](https://github.com/user-attachments/assets/e27c1c60-3d11-4302-9903-6966ebc79dc7)
 
 
 # 3. Business Plan
