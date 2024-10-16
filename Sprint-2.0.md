@@ -26,6 +26,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 ![image](https://github.com/user-attachments/assets/5466726a-27a3-4582-9a59-eef758750796)
 ### Delete Learning Route #8 & # 19
 ![image](https://github.com/user-attachments/assets/941ee586-bfbc-427f-860f-fda8a2fc85d0)
+![image](https://github.com/user-attachments/assets/144d0e40-d8d6-4001-b5f6-101dc2fca931)
+
 ### Learning Preferences #13
 ![image](https://github.com/user-attachments/assets/d02b1a6e-f316-42e8-96fd-b971874f517d)
 ### New educational Material #14
