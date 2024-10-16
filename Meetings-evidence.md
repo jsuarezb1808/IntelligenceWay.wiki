@@ -43,12 +43,20 @@
 
 # Sprint 2
 ### 14/9/2024
+![image](https://github.com/user-attachments/assets/05474a57-b77f-4a20-b54a-b54a84c26b29)
+
 
 ### 16/9/2024
 ![image](https://github.com/user-attachments/assets/0597a965-6012-42c8-9896-2accf3b0336d)
 
 ### 23/9/2024
-### 28/9/2024
+![image](https://github.com/user-attachments/assets/54d5619b-31f9-4b49-aac6-99a69f6362f1)
+
+### 30/9/2024
+![image](https://github.com/user-attachments/assets/4d60f8b6-bab9-4c4d-86a7-6959d7c5caa8)
+no encontramos foto de ese dia entonces prueba del chat
+
+
 ### 5/10/2024
 ### 10/10/2024
 ### 14/10/2024
