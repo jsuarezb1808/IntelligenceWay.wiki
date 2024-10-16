@@ -17,7 +17,9 @@ With the decision to organize everything, we realized that we would also need to
 ![image](https://github.com/user-attachments/assets/2b9fabcf-8666-499c-8dfd-31d6bfe18fb2)
 
 # Backlog update.
-### FALTA
+Due to the challenges we faced in the previous sprint, many of the prior requirements had to be carried over to this sprint. At times, this resulted in an overwhelming number of requirements in progress, which reflects poor practice on our part. However, we managed to develop these requirements in a more organized manner and made progress. Nonetheless, we still have two outstanding requirements: one due to its complexity and the other because a final functionality was not implemented.
+![image](https://github.com/user-attachments/assets/5bdec5db-0743-4347-89bf-25c1163c0161)
+
 # Evidence of ceremonies.
 As we mentioned in the previous meeting, all meetings are stored on a specific page to avoid conflicts (too many images and text). Therefore, on the ceremony evidence page, you will find everything.
 
