@@ -24,6 +24,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 # Designed test cases.
 ### Create LogIn and SignUp #4 & #5
 ![image](https://github.com/user-attachments/assets/5466726a-27a3-4582-9a59-eef758750796)
+![image](https://github.com/user-attachments/assets/2e237db5-e4f6-43b8-98de-4819fca28099)
+
 ### Delete Learning Route #8 & # 19
 ![image](https://github.com/user-attachments/assets/941ee586-bfbc-427f-860f-fda8a2fc85d0)
 ![image](https://github.com/user-attachments/assets/144d0e40-d8d6-4001-b5f6-101dc2fca931)
@@ -32,6 +34,8 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 ![image](https://github.com/user-attachments/assets/d02b1a6e-f316-42e8-96fd-b971874f517d)
 ### New educational Material #14
 ![image](https://github.com/user-attachments/assets/87cc4359-c3d8-45dc-9a1c-b04f37e9bfb2)
+![image](https://github.com/user-attachments/assets/5e266422-c138-4971-8d05-2d851551d650)
+
 ### LearningPath #15
 ![image](https://github.com/user-attachments/assets/3559a3aa-8fea-4195-8356-2863c1e701db)
 ### Create new route #17
