@@ -61,7 +61,9 @@ We reversed a line of code so that the ID is now related to the actual path name
 # Automated tests.
 ### DANIEL GARCIA HACER
 # Improvements to software quality elements.
-### FALTA
+![Codacy error report](https://github.com/jsuarezb1808/IntelligenceWay/blob/main/multimedia/codacy_screenshot%2010-16-24.png)
+
+
 # Improvement of the business plan.
 ### DANIEL GARCIA HACER
 # Final user testing protocol.
