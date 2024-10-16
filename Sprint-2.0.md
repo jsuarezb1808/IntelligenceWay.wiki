@@ -22,6 +22,7 @@ As we mentioned in the previous meeting, all meetings are stored on a specific p
 # Automated tests.
 # Improvements to software quality elements.
 # Improvement of the business plan.
+### DANIEL GARCIA HACER
 # Final user testing protocol.
 
 ## Main Objective
