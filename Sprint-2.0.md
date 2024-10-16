@@ -7,6 +7,9 @@ We had a small monolith regarding the entire project itself, so we decided to or
 
 ### BEFORE=
 ![image](https://github.com/user-attachments/assets/fe707a13-274b-4d7b-880e-461a4cd0a234)
+### AFTER=
+![image](https://github.com/user-attachments/assets/970b1833-2045-4910-834f-572f54d3225e)
+
 
 With the decision to organize everything, we realized that we would also need to change some functionalities. In summary, the architecture now looks like this:
 
