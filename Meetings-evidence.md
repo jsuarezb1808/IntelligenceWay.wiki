@@ -58,7 +58,10 @@ no encontramos foto de ese dia entonces prueba del chat
 
 
 ### 5/10/2024
+Reuniones separadas de 2 a 2 para hacer pair programming
 ### 10/10/2024
+![image](https://github.com/user-attachments/assets/1ae4ca88-678b-4735-ac9e-28c52774effb)
+
 
 ### 15/10/2024
 ![image](https://github.com/user-attachments/assets/5c7fe76b-09d4-4724-a978-51a04b855d15)
