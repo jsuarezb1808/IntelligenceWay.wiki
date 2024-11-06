@@ -1,4 +1,4 @@
-# Documento Formal SoftServe
+# Formal Document SoftServe
 # Business Plan
 ## Risk Analysis and Contingency Strategies
 1. Technical Challenges in Adaptive Algorithm Development
@@ -25,7 +25,7 @@ As we mentioned in the last sprint, these tests would be more personalized and m
 After measuring each action, rating, and reviewing questions, three conclusions were drawn.
 
 ![image](https://github.com/user-attachments/assets/419a8f71-d571-43da-95da-d828260cc47b)
-### conclusion
+### Conclusion
 1. All users rated satisfaction and intuitiveness with a score of 4 or 5, indicating an overall positive experience. This suggests that the application is user-friendly and meets users' expectations for basic functionality.
 
 2. Some users suggested adjustments for secondary features, like reporting issues and deleting paths. For example, Laura R. mentioned that it would be better to send reports differently, while Carlos suggested adding an "undo" button for deleting.
