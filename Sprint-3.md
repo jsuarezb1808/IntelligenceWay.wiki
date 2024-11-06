@@ -1,3 +1,6 @@
+# Objective for today:
+Refine functionality details, finalize improvements to the code, conduct real user testing, and see if the project is viable in the future.
+
 # Formal Document SoftServe
 # Business Plan
 ## Risk Analysis and Contingency Strategies
