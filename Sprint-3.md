@@ -2,6 +2,23 @@
 Refine functionality details, finalize improvements to the code, conduct real user testing, and see if the project is viable in the future.
 
 # Formal Document SoftServe
+# Bug reports
+## October 16th
+While we were trying to implement a paginator feature for the list of favorites, the view stopped showing the favorites list.
+### Fix
+We had to change some of the logic in the view to fix the problem, implementing a built-in Django paginator.
+## October 30th
+We noticed the favorite list wasn't the current user's list, the app showed all routes instead of the ones added by the user.
+### Fix
+We modified the query to only send data from user's own favorite list.
+## October 31st
+Instead of adding only contents that met both the user's time and type criteria, it was adding all contents as long as they met the type criteria.
+### Fix
+We had a little typo in the algorithm, so we were always passing a True boolean value in the time criteria conditional. We also noticed it was a little redundant, so we changed the code a little to avoid verbose.
+## October 31st
+The report form was broken because of some changes in variables names, which generated an error, sending the user to a broken view.
+### Fix
+We just changed the variable name in the report view and it started working again.
 # Business Plan
 ## Risk Analysis and Contingency Strategies
 1. Technical Challenges in Adaptive Algorithm Development
