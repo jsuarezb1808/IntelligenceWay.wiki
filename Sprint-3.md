@@ -49,7 +49,7 @@ The way we see the project becoming viable is by providing long-term maintenance
 4. Data Privacy and Security Risks
 **Risk:** Handling user data, especially personal preferences and learning progress, requires strong data protection measures. Any breach could harm the platform’s reputation and user trust.
 **Contingency:** Prioritize security by implementing industry-standard encryption and regular security audits.
-# Pruebas Usabilidad Usuarios
+# User Usability Tests
 
 As we mentioned in the last sprint, these tests would be more personalized and measured to observe the path each user takes to complete each action.
 After measuring each action, rating, and reviewing questions, three conclusions were drawn.
