@@ -10,6 +10,12 @@
 3. Competition from Established E-Learning Platforms
 **Risk:** Competitors like Coursera, Udemy, or LinkedIn Learning may implement similar personalization features, making it difficult for your platform to stand out.
 **Contingency:** Focus on niche areas where deep personalization offers a unique advantage, such as specific learning styles or highly interactive pathways.
+
+## Conclusions on the project's viability:
+
+After reviewing all possible options, feedback, and monetization strategies for the project's scope, we believe that in the short term, it is challenging for the project to be viable. With the current freemium model, we expect returns over a longer period. Additionally, with current AI models, updating course lists is becoming faster and more efficient. As a result, our algorithm may become obsolete.
+
+The way we see the project becoming viable is by providing long-term maintenance, incorporating AI to enhance its functionality, and refining details such as UX, profile interfaces, colors, design, etc.
 4. Data Privacy and Security Risks
 **Risk:** Handling user data, especially personal preferences and learning progress, requires strong data protection measures. Any breach could harm the platform’s reputation and user trust.
 **Contingency:** Prioritize security by implementing industry-standard encryption and regular security audits.
