@@ -11,6 +11,10 @@ We had to change some of the logic in the view to fix the problem, implementing 
 We noticed the favorite list wasn't the current user's list, the app showed all routes instead of the ones added by the user.
 ### Fix
 We modified the query to only send data from user's own favorite list.
+## October 30th
+When a user tried to mark a content as completed, it was shared along with all the other users, instead of being a unique completion list for each user.
+### Fix
+We created a new auxiliar model that allowed the connection between the route, the completion list and the content, that way, allowing the user to track only their own progress.
 ## October 31st
 Instead of adding only contents that met both the user's time and type criteria, it was adding all contents as long as they met the type criteria.
 ### Fix
