@@ -1,6 +1,9 @@
 # Objective for today:
 Refine functionality details, finalize improvements to the code, conduct real user testing, and see if the project is viable in the future.
 
+Canva:
+https://www.canva.com/design/DAGWYRjeVk4/XuvuJhelVEEIZNii4wPVTw/edit?utm_content=DAGWYRjeVk4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 # Formal Document SoftServe
 
 # Backlog
