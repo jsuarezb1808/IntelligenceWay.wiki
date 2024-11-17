@@ -4,10 +4,10 @@ Refine functionality details, finalize improvements to the code, conduct real us
 # Canva:
 https://www.canva.com/design/DAGWYRjeVk4/XuvuJhelVEEIZNii4wPVTw/edit?utm_content=DAGWYRjeVk4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-# Formal Document SoftServe
-
-#User's Manual
+# User's Manual
 https://www.notion.so/User-s-Manual-13c0d31c56ca807b9013e84ba34a57da?pvs=4
+
+# Formal Document SoftServe
 
 # Backlog
 We continued developing user stories as per usual. 
