@@ -70,3 +70,6 @@ After measuring each action, rating, and reviewing questions, three conclusions 
 For the deployment of our app, IntelligenceWay, we decided to use the Google Cloud Platform (GCP) service, utilizing a Docker container for the service. The app can be accessed via the following IP address: http://34.136.63.41:8000/
 
 The app is running in a containerized environment, which provides isolation and portability, allowing for easy scaling and deployment across various cloud services. Docker enables us to package the application along with its dependencies, ensuring a consistent and reproducible environment regardless of the underlying infrastructure.
+
+
+![image](https://github.com/user-attachments/assets/fe505729-40ea-4557-aa67-739c8a5e663e)
