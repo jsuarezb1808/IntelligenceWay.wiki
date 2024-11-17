@@ -65,4 +65,8 @@ After measuring each action, rating, and reviewing questions, three conclusions 
 
 3. Mariana, who gave a lower score in comfort (3) and commented "potential but change design," indicates that less experienced users may find visual or design-related challenges in the interface. This suggests that visual adjustments could enhance clarity and accessibility, particularly for users with less experience or familiarity with the platform.
 
+## App deployment
 
+For the deployment of our app, IntelligenceWay, we decided to use the Google Cloud Platform (GCP) service, utilizing a Docker container for the service. The app can be accessed via the following IP address: http://34.136.63.41:8000/
+
+The app is running in a containerized environment, which provides isolation and portability, allowing for easy scaling and deployment across various cloud services. Docker enables us to package the application along with its dependencies, ensuring a consistent and reproducible environment regardless of the underlying infrastructure.
