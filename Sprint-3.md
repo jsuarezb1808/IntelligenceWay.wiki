@@ -6,6 +6,9 @@ https://www.canva.com/design/DAGWYRjeVk4/XuvuJhelVEEIZNii4wPVTw/edit?utm_content
 
 # Formal Document SoftServe
 
+#User's Manual
+https://www.notion.so/User-s-Manual-13c0d31c56ca807b9013e84ba34a57da?pvs=4
+
 # Backlog
 We continued developing user stories as per usual. 
 Our product owner gave us some feedback a requested some changes to the report form and the completion marks.
